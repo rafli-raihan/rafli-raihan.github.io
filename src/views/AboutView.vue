@@ -113,7 +113,7 @@ li {
     }
 
     .profile-img-placeholder{
-        width: 90vw;
+        width: 82vw;
         height: 50vh;
         background-repeat: no-repeat;
         background-size: cover;

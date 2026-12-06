@@ -5,8 +5,7 @@ const route = useRoute()
 </script>
 
 <template>
-  <nav>
-    <div class="nav-container">
+    <nav>
       <div class="logo">
         Rafli \ <span>{{ route.path === '/' ? "raihan's" : route.path.slice(1) }}</span>
       </div>
@@ -17,9 +16,24 @@ const route = useRoute()
         <!-- <RouterLink to="/blog" active-class="active">Posts</RouterLink> -->
         <RouterLink to="/about" active-class="active">About Me</RouterLink>
       </div>
-    </div>
-  </nav>
+    </nav>
 </template>
 
 <style scoped>
+nav {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  max-width: 90vw;
+  margin: 0 auto;
+}
+
+@media screen and (max-width: 900px) {
+  nav {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+}
 </style>

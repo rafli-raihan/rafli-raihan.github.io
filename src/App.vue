@@ -60,11 +60,9 @@ const route = useRoute()
 
 <style>
 header {
-  position: static;
-  display: block;
-  align-items: center;
-  justify-content: space-between;
-  height: min-content;
+  position: sticky;
+  top: 0;
+  background-color: var(--color-background);
 }
 
 /* main {

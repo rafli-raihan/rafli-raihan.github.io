@@ -9,7 +9,7 @@
         <div class="btn-group">
             <!-- HTML Link Wajib -->
             <RouterLink to="/about" active-class="active" class="btn btn-primary">About Me</RouterLink>
-            <RouterLink to="/gallery" active-class="active" class="btn btn-secondary">Galerry</RouterLink>
+            <RouterLink to="/gallery" active-class="active" class="btn btn-secondary">Gallery</RouterLink>
             <!-- Ntar diganti pake blogs Gallery nya kalo udh full stack
             <a href="about.html" class="btn btn-primary">View About Me &rarr;</a>
             <a href="blog.html" class="btn btn-secondary-alt">View Posts &rarr;</a> -->
