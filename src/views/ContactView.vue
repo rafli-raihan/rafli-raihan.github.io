@@ -219,12 +219,20 @@ input[type="text"]:focus, input[type="email"]:focus, textarea:focus {
     width: 100%;
 }
 
-table {
-    min-width: 100%;
+table,
+tr,
+td {
+  background-color: transparent;
+  border: none;
+  border-collapse: collapse;
 }
 
-td{
-    padding: 3px;
+table {
+  min-width: 100%;
+}
+
+td {
+  padding: 3px;
 }
 
 #sosmed-btn {
